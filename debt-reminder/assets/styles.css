@@ -1,0 +1,4 @@
+body { background-color: #f6f8fb; }
+.card { border-radius: 12px; }
+.btn { border-radius: 10px; }
+.navbar { backdrop-filter: saturate(110%) blur(6px); }
